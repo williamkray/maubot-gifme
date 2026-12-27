@@ -1,3 +1,5 @@
+> **This project has moved.** Its home is now <https://git.mssj.me/jobmachine/maubot-gifme>. This GitHub repository is a mirror of that one; please go there for the latest code and releases.
+
 # gifme
 [![Chat on Matrix](https://img.shields.io/badge/chat_on_matrix-%23dev:mssj.me-green)](https://matrix.to/#/#dev:mssj.me)
 
